@@ -1,0 +1,36 @@
+{
+  "nodes": [
+    {
+      "id": "user_input",
+      "type": "Input",
+      "label": "User Request",
+      "nodeCategory": "input",
+      "position": { "x": 100, "y": 200 }
+    },
+    {
+      "id": "weather_agent",
+      "type": "Agent",
+      "label": "Weather Reminder Agent",
+      "nodeCategory": "agent",
+      "agentId": "698309ac6ca97635e789a795",
+      "position": { "x": 400, "y": 200 }
+    },
+    {
+      "id": "response_output",
+      "type": "Output",
+      "label": "Weather Response",
+      "nodeCategory": "end",
+      "position": { "x": 700, "y": 200 }
+    }
+  ],
+  "edges": [
+    {
+      "source": "user_input",
+      "target": "weather_agent"
+    },
+    {
+      "source": "weather_agent",
+      "target": "response_output"
+    }
+  ]
+}

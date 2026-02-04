@@ -1,0 +1,27 @@
+{
+  "agent_name": "Weather Reminder Agent",
+  "agent_id": "698309ac6ca97635e789a795",
+  "test_message": "Check the weather for San Francisco. It looks like there's a 75% chance of moderate rain this afternoon with temperatures around 62\u00b0F.",
+  "expected_purpose": "analyzer",
+  "timestamp": "2026-02-04T08:56:55.545885",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "needsUmbrella": true,
+      "rainProbability": 75,
+      "intensity": "heavy",
+      "expectedTime": "12:00 PM - 4:00 PM",
+      "message": "There's a high chance of heavy rain this afternoon in San Francisco. Don't forget your umbrella\u2014it's going to be wet and cool out there! \u2602\ufe0f",
+      "temperature": 62,
+      "condition": "Rainy",
+      "location": "San Francisco, CA"
+    },
+    "metadata": {
+      "agent_name": "Weather Reminder Agent",
+      "timestamp": "2024-06-11T18:00:00Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"needsUmbrella\": true,\n    \"rainProbability\": 75,\n    \"intensity\": \"heavy\",\n    \"expectedTime\": \"12:00 PM - 4:00 PM\",\n    \"message\": \"There's a high chance of heavy rain this afternoon in San Francisco. Don't forget your umbrella\u2014it's going to be wet and cool out there! \u2602\ufe0f\",\n    \"temperature\": 62,\n    \"condition\": \"Rainy\",\n    \"location\": \"San Francisco, CA\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Weather Reminder Agent\",\n    \"timestamp\": \"2024-06-11T18:00:00Z\"\n  }\n}"
+}

@@ -1,0 +1,60 @@
+{
+  "agent_name": "Weather Reminder Agent",
+  "agent_id": "698309ac6ca97635e789a795",
+  "agent_purpose": "analyzer",
+  "description": "Weather analysis agent that determines umbrella needs based on weather conditions",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "needsUmbrella": "boolean",
+      "rainProbability": "number",
+      "intensity": "string",
+      "expectedTime": "string",
+      "message": "string",
+      "temperature": "number",
+      "condition": "string",
+      "location": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "needsUmbrella": true,
+      "rainProbability": 55,
+      "intensity": "moderate",
+      "expectedTime": "1:00 PM - 4:00 PM",
+      "message": "Moderate rain is expected this afternoon between 1:00 PM and 4:00 PM. Don't forget your umbrella if you're heading out! \ud83c\udf26\ufe0f",
+      "temperature": 68,
+      "condition": "Cloudy",
+      "location": "Sample City"
+    },
+    "metadata": {
+      "agent_name": "Weather Reminder Agent",
+      "timestamp": "2024-06-12T10:30:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-04T08:57:12.429187",
+  "test_message_used": "Analyze this sample data for testing",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "needsUmbrella": true,
+      "rainProbability": 55,
+      "intensity": "moderate",
+      "expectedTime": "1:00 PM - 4:00 PM",
+      "message": "Moderate rain is expected this afternoon between 1:00 PM and 4:00 PM. Don't forget your umbrella if you're heading out! \ud83c\udf26\ufe0f",
+      "temperature": 68,
+      "condition": "Cloudy",
+      "location": "Sample City"
+    },
+    "metadata": {
+      "agent_name": "Weather Reminder Agent",
+      "timestamp": "2024-06-12T10:30:00Z"
+    }
+  }
+}

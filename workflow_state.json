@@ -1,0 +1,13 @@
+{
+  "workflow_created": true,
+  "agents": [
+    {
+      "name": "Weather Reminder Agent",
+      "agent_id": "698309ac6ca97635e789a795",
+      "type": "Single",
+      "status": "created",
+      "schema_saved": true
+    }
+  ],
+  "last_updated": "2026-02-04T00:00:00Z"
+}
